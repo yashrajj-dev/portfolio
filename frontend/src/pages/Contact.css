@@ -1,0 +1,121 @@
+.contact__grid {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.contact__info {
+  padding: 32px;
+}
+
+.contact__info h3 {
+  font-size: 1.05rem;
+  margin-bottom: 18px;
+}
+
+.contact__info-social-title {
+  font-size: 1.05rem;
+  margin: 28px 0 14px;
+}
+
+.contact__info-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.contact__info-label {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--color-text-faint);
+  margin-bottom: 3px;
+}
+
+.contact__info-list a {
+  font-weight: 500;
+  transition: color var(--transition-fast);
+}
+
+.contact__info-list a:hover {
+  color: var(--accent-teal);
+}
+
+.contact__form {
+  padding: 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact__field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.contact__field label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+.contact__field input,
+.contact__field textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--color-border);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 0.92rem;
+  transition: border-color var(--transition-fast), background var(--transition-fast);
+  resize: vertical;
+}
+
+.contact__field input:focus,
+.contact__field textarea:focus {
+  outline: none;
+  border-color: var(--accent-teal);
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.contact__field input[aria-invalid='true'],
+.contact__field textarea[aria-invalid='true'] {
+  border-color: var(--error);
+}
+
+.contact__error {
+  font-size: 0.78rem;
+  color: var(--error);
+}
+
+.contact__submit {
+  align-self: flex-start;
+  margin-top: 4px;
+}
+
+.contact__status {
+  font-size: 0.88rem;
+  padding: 12px 16px;
+  border-radius: var(--radius-sm);
+}
+
+.contact__status--success {
+  color: var(--success);
+  background: rgba(52, 211, 153, 0.1);
+  border: 1px solid rgba(52, 211, 153, 0.3);
+}
+
+.contact__status--error {
+  color: var(--error);
+  background: rgba(248, 113, 113, 0.1);
+  border: 1px solid rgba(248, 113, 113, 0.3);
+}
+
+@media (max-width: 860px) {
+  .contact__grid {
+    grid-template-columns: 1fr;
+  }
+}

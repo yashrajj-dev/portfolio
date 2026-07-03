@@ -1,0 +1,88 @@
+[
+  {
+    "id": 1,
+    "title": "TaskFlow",
+    "description": "A collaborative task management app with real-time updates, drag-and-drop boards, and team workspaces. Built with a focus on speed and a distraction-free interface.",
+    "image": "/projects/taskflow.svg",
+    "tags": [
+      "React",
+      "Node.js",
+      "Express",
+      "Socket.IO"
+    ],
+    "githubUrl": "https://github.com/aaravsharma/taskflow",
+    "liveUrl": "https://taskflow-demo.vercel.app",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "MarketPulse",
+    "description": "A dashboard that tracks stock and crypto prices in real time, with customizable watchlists and price alerts delivered by email.",
+    "image": "/projects/marketpulse.svg",
+    "tags": [
+      "React",
+      "Chart.js",
+      "Express",
+      "REST API"
+    ],
+    "githubUrl": "https://github.com/aaravsharma/marketpulse",
+    "liveUrl": "https://marketpulse-demo.vercel.app",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "title": "RecipeBox",
+    "description": "A recipe organizer with search, tagging, and a smart shopping-list generator that merges ingredients across selected recipes.",
+    "image": "/projects/recipebox.svg",
+    "tags": [
+      "React",
+      "Node.js",
+      "JSON Storage"
+    ],
+    "githubUrl": "https://github.com/aaravsharma/recipebox",
+    "liveUrl": "https://recipebox-demo.vercel.app",
+    "featured": false
+  },
+  {
+    "id": 4,
+    "title": "DevNotes",
+    "description": "A minimal markdown note-taking app for developers, with code syntax highlighting and instant local search.",
+    "image": "/projects/devnotes.svg",
+    "tags": [
+      "React",
+      "Markdown",
+      "LocalStorage"
+    ],
+    "githubUrl": "https://github.com/aaravsharma/devnotes",
+    "liveUrl": "https://devnotes-demo.vercel.app",
+    "featured": false
+  },
+  {
+    "id": 5,
+    "title": "FitTrack",
+    "description": "A workout logging app that visualizes progress over time and suggests the next workout based on training history.",
+    "image": "/projects/fittrack.svg",
+    "tags": [
+      "React",
+      "Express",
+      "Chart.js"
+    ],
+    "githubUrl": "https://github.com/aaravsharma/fittrack",
+    "liveUrl": "https://fittrack-demo.vercel.app",
+    "featured": true
+  },
+  {
+    "id": 6,
+    "title": "ShortLink",
+    "description": "A URL shortener with click analytics, QR code generation, and custom slugs.",
+    "image": "/projects/shortlink.svg",
+    "tags": [
+      "Node.js",
+      "Express",
+      "React"
+    ],
+    "githubUrl": "https://github.com/aaravsharma/shortlink",
+    "liveUrl": "https://shortlink-demo.vercel.app",
+    "featured": false
+  }
+]

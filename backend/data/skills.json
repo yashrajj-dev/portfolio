@@ -1,0 +1,31 @@
+{
+  "categories": [
+    {
+      "name": "Frontend",
+      "skills": [
+        { "name": "React.js", "level": 90 },
+        { "name": "JavaScript (ES6+)", "level": 92 },
+        { "name": "HTML5 & CSS3", "level": 95 },
+        { "name": "Tailwind CSS", "level": 85 }
+      ]
+    },
+    {
+      "name": "Backend",
+      "skills": [
+        { "name": "Node.js", "level": 88 },
+        { "name": "Express.js", "level": 87 },
+        { "name": "REST APIs", "level": 90 },
+        { "name": "MongoDB", "level": 78 }
+      ]
+    },
+    {
+      "name": "Tools & Platforms",
+      "skills": [
+        { "name": "Git & GitHub", "level": 90 },
+        { "name": "Docker", "level": 72 },
+        { "name": "Vercel / Render", "level": 80 },
+        { "name": "Figma", "level": 65 }
+      ]
+    }
+  ]
+}

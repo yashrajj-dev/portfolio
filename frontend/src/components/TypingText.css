@@ -1,0 +1,19 @@
+.typing-text {
+  display: inline-flex;
+  align-items: center;
+}
+
+.typing-text__cursor {
+  display: inline-block;
+  width: 2px;
+  height: 1em;
+  margin-left: 4px;
+  background: var(--accent-teal);
+  animation: typing-blink 0.9s step-end infinite;
+}
+
+@keyframes typing-blink {
+  50% {
+    opacity: 0;
+  }
+}

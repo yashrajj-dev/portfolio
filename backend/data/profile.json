@@ -1,0 +1,18 @@
+{
+  "name": "Aarav Sharma",
+  "title": "Full Stack Developer",
+  "tagline": "I build fast, reliable web applications from database to deploy.",
+  "location": "Pune, Maharashtra, India",
+  "bio": "I'm a full stack developer who enjoys turning complex problems into clean, usable products. I work mainly with React and Node.js, and I care about writing code that's easy to read six months later. When I'm not shipping features, I'm usually exploring new tools, contributing to small open-source projects, or refining side projects until they feel right.",
+  "yearsOfExperience": 3,
+  "email": "aarav.sharma.dev@gmail.com",
+  "phone": "+91 98765 43210",
+  "resumeUrl": "/resume.pdf",
+  "avatar": "/avatar.svg",
+  "typingRoles": [
+    "Full Stack Developer",
+    "React Engineer",
+    "Node.js Developer",
+    "UI/UX Enthusiast"
+  ]
+}

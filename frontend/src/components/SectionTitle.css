@@ -1,0 +1,12 @@
+.section-head-block--center {
+  text-align: center;
+}
+
+.section-head-block--center .section-subtitle {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.section-head-block--center .eyebrow::before {
+  display: none;
+}

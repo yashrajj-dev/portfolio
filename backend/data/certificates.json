@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "title": "Full Stack Web Development",
+    "issuer": "Meta (Coursera)",
+    "date": "2024-03-15",
+    "image": "/certificates/meta-fullstack.svg",
+    "credentialUrl": "https://coursera.org/verify/example1"
+  },
+  {
+    "id": 2,
+    "title": "AWS Certified Cloud Practitioner",
+    "issuer": "Amazon Web Services",
+    "date": "2023-11-02",
+    "image": "/certificates/aws-cloud.svg",
+    "credentialUrl": "https://aws.amazon.com/verification/example2"
+  },
+  {
+    "id": 3,
+    "title": "JavaScript Algorithms and Data Structures",
+    "issuer": "freeCodeCamp",
+    "date": "2023-06-20",
+    "image": "/certificates/fcc-js.svg",
+    "credentialUrl": "https://freecodecamp.org/certification/example3"
+  },
+  {
+    "id": 4,
+    "title": "React - The Complete Guide",
+    "issuer": "Udemy",
+    "date": "2022-09-10",
+    "image": "/certificates/udemy-react.svg",
+    "credentialUrl": "https://udemy.com/certificate/example4"
+  }
+]
